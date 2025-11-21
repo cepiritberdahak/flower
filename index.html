@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aesthetic Pink Flower Gift</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(to bottom right, #ffd6e8, #fff2fa);
+        overflow: hidden;
+    }
+    .container {
+        max-width: 420px;
+        margin: 60px auto;
+        background: rgba(255, 255, 255, 0.6);
+        padding: 25px;
+        text-align: center;
+        border-radius: 25px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        backdrop-filter: blur(10px);
+    }
+    h1 {
+        color: #d65ba3;
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-shadow: 0 2px 8px rgba(255, 160, 200, 0.6);
+    }
+    .flower-img {
+        width: 85%;
+        border-radius: 18px;
+        margin-bottom: 18px;
+        filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.15));
+        transition: 0.3s ease;
+    }
+    .flower-img:hover {
+        transform: scale(1.03);
+        filter: drop-shadow(0 12px 20px rgba(255, 155, 200, 0.4));
+    }
+    .message {
+        padding: 15px;
+        background: #fff0f8;
+        color: #8a3d6b;
+        border-radius: 14px;
+        line-height: 1.6;
+        font-size: 16px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .fall {
+        position: fixed;
+        top: -10px;
+        font-size: 22px;
+        animation: fall linear infinite;
+        pointer-events: none;
+    }
+    @keyframes fall {
+        to { transform: translateY(120vh); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2024/01/09/audio_0e650ba9b5.mp3?filename=calm-soft-piano-190672.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>Your Pink Flower Gift 🌸</h1>
+    <img src="flower.png" class="flower-img">
+    <div class="message">
+        You are blooming beautifully.  
+        Keep going, keep shining,  
+        and never stop believing in yourself ✨💗
+    </div>
+</div>
+
+<script>
+function dropFlower() {
+    const flower = document.createElement("div");
+    flower.classList.add("fall");
+    flower.innerHTML = ["🌸","🌺","💮","🌷"][Math.floor(Math.random()*4)];
+    flower.style.left = Math.random()*100 + "vw";
+    flower.style.animationDuration = (4 + Math.random()*4) + "s";
+    document.body.appendChild(flower);
+    setTimeout(()=>flower.remove(), 9000);
+}
+setInterval(dropFlower, 450);
+</script>
+
+</body>
+</html>
